@@ -1,0 +1,18 @@
+package com.example.haltt7_sd20303.dto;
+
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+public class EmployeeRequest {
+    private String name;
+    private String email;
+    private double sallary;
+
+}
